@@ -2,7 +2,7 @@
 This Cisco Packet Tracer project demonstrates the design and implementation of a Small Office/Home Office (SOHO) network using core CCNA concepts.
 
 #Features:
-VLAN configuration for network segmentation
+VLAN configuration for network segmentation.
 Router-on-a-Stick for inter-VLAN routing
 DHCP configured on the router for automatic IP address assignment
 Wireless connectivity for mobile and laptop devices
